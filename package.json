@@ -10,7 +10,7 @@
     "watch:css": "npx tailwindcss -i ./src/input.css -o ./public/assets/styles.css --watch"
   },
   "dependencies": {
-    "hono": "^4.11.7"
+    "hono": "^5.0.3"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.1.18",
